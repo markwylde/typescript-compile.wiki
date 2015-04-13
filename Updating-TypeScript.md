@@ -6,7 +6,7 @@ Since the currently used version is TypeScript 1.5-alpha which is unsupported th
 ## Preparation
 To prepare for development simple fork and checkout the repository:
 
-```python
+```
 git clone https://github.com/markwylde/typescript-compile typescript-compile
 $ npm install
 ```
@@ -14,7 +14,9 @@ $ npm install
 This will install `grunt` and the `grunt-contrib-uglify`
 
 ## Step 1: Update `typescript.ts`
+Download the latest TypeScript library from github. Note you should select the branch/tag you want. For example the `1.5-alpha` tag.
 
+https://github.com/Microsoft/TypeScript
 
 ## Step 2: Update the `libfile` with the minified `lib.d.ts` file
 
